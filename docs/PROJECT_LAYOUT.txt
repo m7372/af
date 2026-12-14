@@ -1,0 +1,18 @@
+مسارات الملفات:
+NEXORAHMAD_project/
+├── README.md
+├── requirements.txt
+├── tools/
+│   ├── analyze_apk.py
+│   └── build_apk.sh
+├── patches/
+│   └── AndroidManifest.network.example.xml
+└── docs/
+    ├── SEARCH_403.md
+    ├── ANDROID6.md
+    └── PROJECT_LAYOUT.txt
+
+مجلدات يضيفها المستخدم عند العمل:
+input/        ضع APK الذي تملك حق تعديله هنا.
+decoded_app/  ناتج apktool d -o decoded_app input/app.apk.
+output/       ملفات APK الناتجة.
